@@ -36,7 +36,7 @@
 - `tree-sitter-cli` 0.26.1 或更高（需要来自包管理器或 cargo，不要用 npm 版本）
 - make 和 C 编译器，用于编译 treesitter parser 以及 `telescope-fzf-native.nvim`
 - Nerd Font，可选但推荐，用于正常显示图标
-- Lua 5.1 / LuaRocks，可选，只有用到依赖 LuaRocks 的工具时才需要
+- Lua / LuaRocks，可选，只有用到依赖 LuaRocks 的工具时才需要
 
 如果发行版仓库里的 Neovim 版本低于 0.12，或者没有 `tree-sitter-cli`，可以用 AppImage、源码安装 Neovim，
 并用 `cargo install tree-sitter-cli` 安装 CLI。
